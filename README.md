@@ -50,5 +50,9 @@ I'm a cybersecurity professional just starting out in Yerevan. My focus is on un
 ---
 
 <div align="center">
-  <i>"I don't break things. I study how they break so I can fix them."</i>
+  <img src="./carbon.svg">
+</div>
+
+<div align="center">
+  <i>"Frostmourne thirst for blood."</i>
 </div>
