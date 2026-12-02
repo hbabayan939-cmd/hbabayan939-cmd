@@ -50,9 +50,5 @@ I'm a cybersecurity professional just starting out in Yerevan. My focus is on un
 ---
 
 <div align="center">
-  <img src="./carbon.svg">
-</div>
-
-<div align="center">
   <i>"Frostmourne thirst for blood."</i>
 </div>
