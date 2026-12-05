@@ -55,5 +55,5 @@ I'm a cybersecurity professional just starting out in Yerevan. My focus is on un
 ---
 
 <div align="center">
-  <i>"Frostmourne thirst for blood."</i>
+  <i>"If something broken or doesn't work that's not my fault"</i>
 </div>
