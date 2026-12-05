@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center"> 
   
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&width=600&lines=Initializing+KernelPanicKid...;Loading+Security+Modules...;Compiling+C%2B%2B+Payloads...;Target+Acquired.+Ready+to+Pwn.)](https://git.io/typing-svg)
 
