@@ -21,7 +21,7 @@ I'm a cybersecurity professional just starting out in Yerevan. My focus is on un
 
 ### 🛠 kernelpanickid@debian:~$ `cat /etc/skills`
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,py,linux,bash,git,github,docker,vscode,html,css,js,react" />
+  <img src="https://skillicons.dev/icons?i=linux,debian,git,github,docker,vscode,neovim,cpp,py,bash" />
 </p>
 
 ---
