@@ -47,13 +47,6 @@ I'm a cybersecurity professional just starting out in Yerevan. My focus is on un
 
 ---
 
-### kernelpanickid@debian:~$ `cat contributions.log`
-<div align="center">
-  <img src="https://raw.githubusercontent.com/hbabayan939-cmd/hbabayan939-cmd/output/snake.svg" alt="Snake animation" />
-</div>
-
----
-
 <div align="center">
   <i>"If something broken or doesn't work that's not my fault"</i>
 </div>
