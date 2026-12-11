@@ -7,7 +7,7 @@
   <img src="./assets/Nickname.png">
 </div>
 
-> *"I use Debian (and I've survived Arch, btw)."*
+> *"Mu*der on my mind. I got mu*der on my mind. Yellow tape around his body it's a f**kin homicide. His face is on his T shirt and his family is traumatize"*
 ---
 
 ### kernelpanickid@debian:~$ `whoami`
