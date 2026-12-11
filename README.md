@@ -39,8 +39,6 @@ I'm a cybersecurity professional just starting out in Yerevan. My focus is on un
   </tr>
 </table>
 
----
-
 <div align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hbabayan939-cmd&bg_color=000000&color=00FF41&line=00FF41&point=00FF41&area=true&hide_border=true" alt="Activity Graph" />
 </div>
