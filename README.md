@@ -88,7 +88,7 @@ I learn through practical projects, controlled experiments, and technical docume
 
 <div align="center">
 
-<a href="https://github.com/hbabayan939-cmd"><img src="https://img.shields.io/badge/GitHub-hbabayan939--cmd-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
+<a href="https://github.com/hbabayan939-cmd"><img src="https://img.shields.io/badge/GitHub-hbabayan939-cmd-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
 
 <br>
 
