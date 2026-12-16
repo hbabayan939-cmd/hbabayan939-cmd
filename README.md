@@ -84,14 +84,6 @@ I learn through practical projects, controlled experiments, and technical docume
 
 </div>
 
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hbabayan939-cmd&bg_color=080D09&color=00C853&line=00C853&point=C9D1D9&area=true&hide_border=true" width="100%" alt="GitHub contribution activity">
-
-</div>
-
 ## Connect
 
 <div align="center">
