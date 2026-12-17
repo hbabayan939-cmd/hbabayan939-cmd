@@ -94,6 +94,6 @@ I learn through practical projects, controlled experiments, and technical docume
 
 <sub><code>[ SYSTEM STATUS: ONLINE ]</code></sub>
 
-**Stay curious. Read the source. Understand the system.**
+**Worked by KernelPanicKid.**
 
 </div>
