@@ -21,7 +21,7 @@ I learn through practical projects, controlled experiments, and technical docume
 
 - **Development:** C++, Python, Bash and web technologies.
 - **Security:** TCP/IP, network fundamentals, Nmap, and Linux security.
-- **Environment:** Debian 12 · XFCE4 · Ghostty · Neovim · fish.
+- **Environment:** Debian 12 · XFCE4 · Kitty · Neovim · fish.
 - **Approach:** Build, test, understand, document.
 
 ## Tech Stack
