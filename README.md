@@ -19,9 +19,9 @@ I'm a **software developer and cybersecurity learner** interested in how systems
 
 I learn through practical projects, controlled experiments, and technical documentation. My current focus is strengthening my foundations in **C++, Linux, networking, and application security**, with a long-term interest in Red Teaming.
 
-- **Development:** C++, Python, JavaScript, and web technologies.
+- **Development:** C++, Python, Bash and web technologies.
 - **Security:** TCP/IP, network fundamentals, Nmap, and Linux security.
-- **Environment:** Debian 13 · KDE Plasma · Kitty · Neovim · fish.
+- **Environment:** Debian 12 · XFCE4 · Ghostty · Neovim · fish.
 - **Approach:** Build, test, understand, document.
 
 ## Tech Stack
