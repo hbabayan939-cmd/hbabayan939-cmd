@@ -67,7 +67,7 @@ I learn through practical projects, controlled experiments, and technical docume
 |:--|:--|:--|
 | [TCP Echo Server](https://github.com/hbabayan939-cmd/TCP-Echo-Server) | A modular TCP echo server built to explore sockets, client-server communication, and protocol fundamentals. | C++ · CMake |
 | [Cybersecurity Learning Journal](https://github.com/hbabayan939-cmd/cybersecurity-learning-journal) | A bilingual knowledge base for cybersecurity notes, roadmaps, and practical exercises. | Networking · Linux |
-| [DEAD SIGNAL — Linux Edition](https://github.com/hbabayan939-cmd/blackout-linux-edition) | A Linux edition of a PSX-inspired psychological survival horror project. | JavaScript · Three.js |
+| [DEAD SIGNAL — Legacy Edition](https://github.com/hbabayan939-cmd/blackout-linux-edition) | A Linux edition of a PSX-inspired psychological survival horror project. | JavaScript · Three.js |
 | [Last Train — Linux Fork](https://github.com/hbabayan939-cmd/diamondtime-train-linux-version) | A Linux-focused fork of an offline-first focus and reflection application. | React · JavaScript · Python |
 | [OS Casino](https://github.com/hbabayan939-cmd/OS-Casino) | A small desktop slot-game project. | Python · CustomTkinter |
 
