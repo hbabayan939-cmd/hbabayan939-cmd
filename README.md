@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="KernelPanicKid — Matrix-themed developer and cybersecurity banner" width="100%">
+<img src="./assets/hero.svg" alt="LinuxCompMaster — Matrix-themed developer and cybersecurity banner" width="100%">
 
 <br>
 
@@ -89,11 +89,11 @@ I learn through practical projects, controlled experiments, and technical docume
 <div align="center">
 
 <a href="https://github.com/hbabayan939-cmd"><img src="https://img.shields.io/badge/GitHub-hbabayan939-cmd-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
-
+---
 <br>
 
 <sub><code>[ SYSTEM STATUS: ONLINE ]</code></sub>
 
-**Worked by KernelPanicKid.**
+**Worked by LinuxCompMaster.**
 
 </div>
