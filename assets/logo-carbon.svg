@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="LinuxCompMaster carbon metal emblem">
+<defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9ca3aa"/><stop offset=".35" stop-color="#22272d"/><stop offset=".7" stop-color="#080a0c"/><stop offset="1" stop-color="#737b84"/></linearGradient><pattern id="c" width="14" height="14" patternUnits="userSpaceOnUse"><path fill="#151a1f" d="M0 0h7v7H0zM7 7h7v7H7z"/><path fill="#07090b" d="M7 0h7v7H7zM0 7h7v7H0z"/></pattern></defs>
+<rect x="12" y="12" width="488" height="488" rx="42" fill="url(#m)" stroke="#a4abb2" stroke-width="5"/>
+<rect x="26" y="26" width="460" height="460" rx="30" fill="#050607"/><rect x="34" y="34" width="444" height="444" rx="24" fill="url(#c)"/>
+<path d="M90 105h332v302H90z" fill="none" stroke="#737c85" stroke-width="8"/>
+<path d="M145 350V160h52v139h170v51z" fill="#e0e4e8"/>
+<path d="M232 160h52v190h-52z" fill="#8f98a1"/>
+<path d="M310 160h52v190h-52z" fill="#555e67"/>
+<text x="256" y="445" text-anchor="middle" fill="#aeb6be" font-family="monospace" font-size="22" letter-spacing="5">LCM // 01</text>
+</svg>
