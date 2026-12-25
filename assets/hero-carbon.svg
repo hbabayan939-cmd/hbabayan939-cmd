@@ -1,37 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
-<title id="t">LINUXCOMPMaster — Systems / Security</title><desc id="d">A dark industrial control-panel identity with brushed steel details, carbon weave, and a geometric LCM insignia.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">LinuxCompMaster — Forged Black Steel</title>
+<desc id="desc">A stark brutalist black-steel banner with angular machined plates, fine technical markings, and a restrained silver LCM monogram.</desc>
 <defs>
- <linearGradient id="frame" x2="0" y2="1"><stop stop-color="#c2c8ce"/><stop offset=".12" stop-color="#424950"/><stop offset=".5" stop-color="#171c21"/><stop offset=".88" stop-color="#59616a"/><stop offset="1" stop-color="#d0d5da"/></linearGradient>
- <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#11161b"/><stop offset=".55" stop-color="#050709"/><stop offset="1" stop-color="#171d23"/></linearGradient>
- <linearGradient id="type" x2="0" y2="1"><stop stop-color="#f4f6f8"/><stop offset=".55" stop-color="#b7bec5"/><stop offset="1" stop-color="#737c85"/></linearGradient>
- <pattern id="weave" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 0h9v9H0zM9 9h9v9H9z" fill="#171d23"/><path d="M9 0h9v9H9zM0 9h9v9H0z" fill="#080b0e"/><path d="M0 0l9 9m0 0 9 9" stroke="#303840" stroke-width=".7" opacity=".55"/></pattern>
- <pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1h1M2 3h1" stroke="#aeb6be" opacity=".08"/></pattern>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11161b"/><stop offset=".42" stop-color="#030506"/><stop offset="1" stop-color="#171d23"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#343d46"/><stop offset=".45" stop-color="#aab3bb"/><stop offset=".7" stop-color="#3d464f"/><stop offset="1" stop-color="#161b20"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f0f3f5"/><stop offset=".45" stop-color="#aab3bb"/><stop offset="1" stop-color="#5c6670"/></linearGradient>
+ <pattern id="carbon" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0h7v7H0zM7 7h7v7H7z" fill="#151b21"/><path d="M7 0h7v7H7zM0 7h7v7H0z" fill="#070a0d"/></pattern>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#82909c" stroke-opacity=".12" stroke-width="1"/></pattern>
 </defs>
-<rect width="1200" height="360" fill="#030405"/>
-<rect x="12" y="12" width="1176" height="336" rx="10" fill="url(#frame)"/>
-<rect x="19" y="19" width="1162" height="322" rx="7" fill="url(#panel)" stroke="#080a0c" stroke-width="3"/>
-<rect x="27" y="27" width="1146" height="306" rx="4" fill="url(#weave)"/>
-<rect x="27" y="27" width="1146" height="306" rx="4" fill="url(#grain)"/>
-<path d="M48 86H1152M48 282H1152" stroke="#87919b" opacity=".24"/>
-<path d="M48 55h170M982 305h170" stroke="#c2c9d0" stroke-width="2" opacity=".55"/>
-<g fill="#9ba4ad"><circle cx="48" cy="55" r="4"/><circle cx="1152" cy="55" r="4"/><circle cx="48" cy="305" r="4"/><circle cx="1152" cy="305" r="4"/></g>
-<g transform="translate(880 73)">
- <rect width="226" height="214" rx="5" fill="#080b0e" stroke="#59636d" stroke-width="2"/>
- <rect x="12" y="12" width="202" height="190" fill="none" stroke="#303941"/>
- <path d="M32 36h162v130H32z" fill="none" stroke="#89939d" stroke-width="2"/>
- <path d="M55 143V59h26v59h88v25z" fill="#e2e6e9"/>
- <path d="M94 59h26v84H94z" fill="#929ca6"/>
- <path d="M133 59h26v84h-26z" fill="#535d67"/>
- <path d="M113 24v166M22 102h182" stroke="#8b949d" opacity=".25"/>
- <text x="113" y="187" fill="#aeb6be" font-family="monospace" font-size="10" text-anchor="middle" letter-spacing="3">LCM / 001</text>
+<rect width="1200" height="360" fill="#020304"/>
+<path d="M0 0H1200V360H0Z" fill="url(#base)"/>
+<path d="M0 0H1200L1080 360H0Z" fill="url(#carbon)" opacity=".56"/>
+<path d="M0 0H1200L1080 10H0Z" fill="url(#edge)" opacity=".8"/>
+<path d="M0 350H1080L1200 360H0Z" fill="url(#edge)" opacity=".55"/>
+<path d="M790 0H1200V360H670Z" fill="#080c10" stroke="#343d46" stroke-width="2"/>
+<path d="M815 0H1200V360H700Z" fill="url(#grid)"/>
+<path d="M860 0L760 360M900 0L800 360" stroke="#8e99a3" stroke-opacity=".12" stroke-width="1"/>
+<path d="M0 294H760L790 264" fill="none" stroke="#727d87" stroke-opacity=".38" stroke-width="1"/>
+<path d="M64 54H680" stroke="#aeb7bf" stroke-opacity=".42"/>
+<path d="M64 59H310" stroke="#aeb7bf" stroke-opacity=".18"/>
+<g fill="#9ba5ae"><circle cx="64" cy="54" r="3"/><circle cx="680" cy="54" r="3"/></g>
+<g font-family="monospace">
+ <text x="70" y="103" fill="#aeb7bf" font-size="13" letter-spacing="6">LINUX / SYSTEMS / SECURITY</text>
+ <text x="62" y="190" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="800" letter-spacing="-.8">LINUXCOMPMaster</text>
+ <path d="M70 214H680" stroke="#89939d" stroke-opacity=".5"/>
+ <text x="70" y="254" fill="#c1c8ce" font-size="17" letter-spacing="2.4">ENGINEER THE SYSTEM.</text>
+ <text x="70" y="281" fill="#c1c8ce" font-size="17" letter-spacing="2.4">UNDERSTAND THE MACHINE.</text>
+ <text x="70" y="326" fill="#68737d" font-size="10" letter-spacing="4">LCM // FIELD NOTES 001</text>
 </g>
-<g font-family="Arial,Helvetica,sans-serif">
- <text x="76" y="104" fill="#a6afb8" font-family="monospace" font-size="13" letter-spacing="5">LINUX / SYSTEMS / SECURITY</text>
- <text x="72" y="190" fill="url(#type)" font-size="62" font-weight="800" letter-spacing="1">LINUXCOMPMaster</text>
- <path d="M76 211h650" stroke="#7c8791" stroke-width="1" opacity=".55"/>
- <text x="78" y="250" fill="#c4cbd1" font-family="monospace" font-size="18" letter-spacing="2">ENGINEER THE SYSTEM. UNDERSTAND THE MACHINE.</text>
- <text x="78" y="307" fill="#7e8993" font-family="monospace" font-size="10" letter-spacing="4">PROFILE / 001</text>
- <text x="1118" y="307" fill="#7e8993" font-family="monospace" font-size="10" text-anchor="end" letter-spacing="3">BLACK STEEL EDITION</text>
+<g transform="translate(876 54)">
+ <path d="M20 0H248L228 20V232L248 252H0V20Z" fill="#050709" stroke="#59636d" stroke-width="2"/>
+ <path d="M35 25H213V206H35Z" fill="none" stroke="#59636d" stroke-width="1"/>
+ <path d="M56 164V68h29v68h82v28z" fill="url(#silver)"/>
+ <path d="M111 68h29v96h-29z" fill="#929ca6"/>
+ <path d="M166 68h29v96h-29z" fill="#515c66"/>
+ <path d="M124 25V206M35 115H213" stroke="#89939d" opacity=".2"/>
+ <text x="124" y="232" fill="#aeb7bf" text-anchor="middle" font-size="10" letter-spacing="4">BLACK STEEL / 01</text>
 </g>
-<path d="M27 27h1146v306H27z" fill="none" stroke="#b7c0c8" stroke-opacity=".16"/>
+<g stroke="#77838e" stroke-width="1" opacity=".55"><path d="M1110 54h34m-17 -17v34M1110 306h34m-17 -17v34"/><path d="M36 306h22m-11 -11v22"/></g>
+<text x="1150" y="337" fill="#59636d" font-family="monospace" font-size="9" text-anchor="end" letter-spacing="2">DESIGNED FOR THE CRAFT</text>
 </svg>
