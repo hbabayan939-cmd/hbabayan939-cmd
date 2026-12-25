@@ -1,8 +1,6 @@
 <div align="center">
 <img src="assets/hero-carbon.svg" alt="LinuxCompMaster — Black Steel Edition" width="100%">
 <br>
-<img src="assets/logo-carbon.svg" alt="LinuxCompMaster LCM insignia" width="112">
-<br>
 <strong>SYSTEMS ENGINEERING · SOFTWARE DEVELOPMENT · CYBERSECURITY</strong>
 <br><br>
 <a href="https://github.com/hbabayan939-cmd?tab=followers"><img src="https://img.shields.io/github/followers/hbabayan939-cmd?style=for-the-badge&label=FOLLOWERS&color=171b20&labelColor=050607" alt="GitHub followers"></a>
