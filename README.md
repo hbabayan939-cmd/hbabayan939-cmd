@@ -56,13 +56,21 @@ I learn by building practical projects, testing ideas in controlled environments
 
 <img src="assets/divider-metal.svg" alt="" width="100%">
 
-## // GITHUB METRICS
+## // TECHNICAL INTERESTS
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=hbabayan939-cmd&show_icons=true&hide_border=true&bg_color=050607&title_color=C8CDD3&text_color=A6ADB5&icon_color=8A949E&border_radius=4)
+<div align="center">
 
-![GitHub contribution streak](https://streak-stats.demolab.com?user=hbabayan939-cmd&hide_border=true&background=050607&ring=8A949E&fire=C8CDD3&currStreakNum=E5E8EB&sideNums=A6ADB5&currStreakLabel=C8CDD3&sideLabels=8A949E&dates=737C85)
+| DOMAIN | AREAS OF INTEREST |
+|:--|:--|
+| **SYSTEMS ENGINEERING** | Linux Internals · Operating Systems · System Architecture |
+| **NETWORK ENGINEERING** | TCP/IP · Network Protocols · Socket Programming |
+| **CYBERSECURITY** | Network Reconnaissance · Application Security · Penetration Testing |
+| **SOFTWARE DEVELOPMENT** | C++ · Python · Backend Development · CLI Tools |
+| **RESEARCH & ANALYSIS** | Reverse Engineering · Technical Research · Digital Forensics |
 
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hbabayan939-cmd&layout=compact&hide_border=true&bg_color=050607&title_color=C8CDD3&text_color=A6ADB5)
+</div>
+
+> `FOCUS: UNDERSTAND HOW SYSTEMS WORK — FROM THE LOWEST LEVEL UP.`
 
 <img src="assets/divider-metal.svg" alt="" width="100%">
 
