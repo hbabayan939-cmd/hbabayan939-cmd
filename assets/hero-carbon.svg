@@ -18,7 +18,7 @@
 <g fill="#9ba5ae"><circle cx="64" cy="54" r="3"/><circle cx="680" cy="54" r="3"/></g>
 <g font-family="monospace">
  <text x="70" y="103" fill="#aeb7bf" font-size="13" letter-spacing="6">LINUX / SYSTEMS / SECURITY</text>
- <text x="62" y="190" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="800" letter-spacing="-.8">LINUXCOMPMaster</text>
+ <text x="62" y="190" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="800" letter-spacing="-.8">LINUXCOMPMASTER</text>
  <path d="M70 214H680" stroke="#89939d" stroke-opacity=".5"/>
  <text x="70" y="254" fill="#c1c8ce" font-size="17" letter-spacing="2.4">ENGINEER THE SYSTEM.</text>
  <text x="70" y="281" fill="#c1c8ce" font-size="17" letter-spacing="2.4">UNDERSTAND THE MACHINE.</text>
