@@ -43,18 +43,21 @@ I learn by building practical projects, testing ideas in controlled environments
 </div>
 <img src="assets/divider-metal.svg" alt="" width="100%">
 
-## // SELECTED PROJECTS
+## // ENGINEERING PHILOSOPHY
 
-| PROJECT | DESCRIPTION | TECHNOLOGY |
-|:--|:--|:--|
-| [OwlRecon](https://github.com/hbabayan939-cmd/owlrecon) | Early-stage CLI toolkit for network reconnaissance and security auditing. Current CLI shell is a starting point; scanning capabilities are planned. | Python |
-| [TCP Echo Server](https://github.com/hbabayan939-cmd/TCP-Echo-Server) | Modular TCP echo server exploring sockets, client-server communication, and protocol fundamentals. | C++17 · CMake |
-| [Cybersecurity Learning Journal](https://github.com/hbabayan939-cmd/cybersecurity-learning-journal) | Bilingual knowledge base for cybersecurity notes, roadmaps, and practical exercises. | Linux · Networking |
-| [DEAD SIGNAL](https://github.com/hbabayan939-cmd/blackout-legacy-edition) | PSX-inspired psychological survival horror project. | JavaScript · Three.js |
-| [Last Train — Linux Fork](https://github.com/hbabayan939-cmd/diamondtime-train-linux-version) | Linux-focused fork of a local-first focus and reflection application. | React · JavaScript · Python |
-| [OS Casino](https://github.com/hbabayan939-cmd/OS-Casino) | Desktop slot-game project built for fun. | Python · CustomTkinter |
+**01 — UNDERSTAND BEFORE BUILDING**
+Understand the underlying mechanisms before using abstractions.
 
-<img src="assets/divider-metal.svg" alt="" width="100%">
+**02 — BUILD WITH PURPOSE**
+Create software that solves real problems.
+
+**03 — THINK CRITICALLY**
+Question assumptions. Analyze behavior. Find root causes.
+
+**04 — NEVER STOP EXPLORING**
+Treat every technical challenge as an opportunity to learn.
+
+`MINDSET: ANALYZE → UNDERSTAND → BUILD → IMPROVE`
 
 ## // TECHNICAL INTERESTS
 
