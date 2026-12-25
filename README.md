@@ -1,10 +1,12 @@
 <div align="center">
-<img src="assets/hero-carbon.svg" alt="LinuxCompMaster — black metal and carbon identity" width="100%">
+<img src="assets/hero-carbon.svg" alt="LinuxCompMaster — Black Steel Edition" width="100%">
 <br>
-<img src="assets/logo-carbon.svg" alt="LinuxCompMaster emblem" width="112">
-**SYSTEMS ENGINEERING · SOFTWARE DEVELOPMENT · CYBERSECURITY**
-[![GitHub followers](https://img.shields.io/github/followers/hbabayan939-cmd?style=for-the-badge&label=FOLLOWERS&color=171b20&labelColor=050607)](https://github.com/hbabayan939-cmd?tab=followers)
-[![Repositories](https://img.shields.io/badge/REPOSITORIES-EXPLORE-171b20?style=for-the-badge&logo=github&logoColor=c8cdd3&labelColor=050607)](https://github.com/hbabayan939-cmd?tab=repositories)
+<img src="assets/logo-carbon.svg" alt="LinuxCompMaster LCM insignia" width="112">
+<br>
+<strong>SYSTEMS ENGINEERING · SOFTWARE DEVELOPMENT · CYBERSECURITY</strong>
+<br><br>
+<a href="https://github.com/hbabayan939-cmd?tab=followers"><img src="https://img.shields.io/github/followers/hbabayan939-cmd?style=for-the-badge&label=FOLLOWERS&color=171b20&labelColor=050607" alt="GitHub followers"></a>
+<a href="https://github.com/hbabayan939-cmd?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-171b20?style=for-the-badge&logo=github&logoColor=c8cdd3&labelColor=050607" alt="Explore repositories"></a>
 </div>
 <img src="assets/divider-metal.svg" alt="" width="100%">
 
@@ -69,7 +71,9 @@ I learn by building practical projects, testing ideas in controlled environments
 ## // CONTACT & SOURCE
 
 <div align="center">
-[![GitHub](https://img.shields.io/badge/GITHUB-LINUXCOMPMaster-171b20?style=for-the-badge&logo=github&logoColor=E5E8EB&labelColor=050607)](https://github.com/hbabayan939-cmd)
-**LINUXCOMPMaster // BLACK METAL SERIES**
+<a href="https://github.com/hbabayan939-cmd"><img src="https://img.shields.io/badge/GITHUB-LINUXCOMPMaster-171b20?style=for-the-badge&logo=github&logoColor=E5E8EB&labelColor=050607" alt="GitHub — LinuxCompMaster"></a>
+<br>
+<strong>LINUXCOMPMaster // BLACK STEEL EDITION</strong>
+<br>
 <sub>Built with curiosity. Driven by understanding. Focused on the craft.</sub>
 </div>
