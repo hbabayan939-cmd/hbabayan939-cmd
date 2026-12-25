@@ -58,8 +58,6 @@ I learn by building practical projects, testing ideas in controlled environments
 
 ## // TECHNICAL INTERESTS
 
-<div align="center">
-
 | DOMAIN | AREAS OF INTEREST |
 |:--|:--|
 | **SYSTEMS ENGINEERING** | Linux Internals · Operating Systems · System Architecture |
@@ -67,8 +65,6 @@ I learn by building practical projects, testing ideas in controlled environments
 | **CYBERSECURITY** | Network Reconnaissance · Application Security · Penetration Testing |
 | **SOFTWARE DEVELOPMENT** | C++ · Python · Backend Development · CLI Tools |
 | **RESEARCH & ANALYSIS** | Reverse Engineering · Technical Research · Digital Forensics |
-
-</div>
 
 > `FOCUS: UNDERSTAND HOW SYSTEMS WORK — FROM THE LOWEST LEVEL UP.`
 
