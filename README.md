@@ -78,7 +78,7 @@ Treat every technical challenge as an opportunity to learn.
 <div align="center">
 <a href="https://github.com/hbabayan939-cmd"><img src="https://img.shields.io/badge/GITHUB-LINUXCOMPMaster-171b20?style=for-the-badge&logo=github&logoColor=E5E8EB&labelColor=050607" alt="GitHub — LinuxCompMaster"></a>
 <br>
-<strong>LINUXCOMPMaster // BLACK STEEL EDITION</strong>
+<strong>LINUXCOMPMASTER // BLACK STEEL EDITION</strong>
 <br>
 <sub>Built with curiosity. Driven by understanding. Focused on the craft.</sub>
 </div>
