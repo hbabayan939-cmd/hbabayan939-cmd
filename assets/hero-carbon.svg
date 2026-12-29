@@ -2,16 +2,16 @@
 <title id="title">LinuxCompMaster — Forged Black Steel</title>
 <desc id="desc">A brutalist black-steel banner with angular machined plates, fine technical markings, and a circular precision-engineering insignia.</desc>
 <defs>
- <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11161b"/><stop offset=".42" stop-color="#030506"/><stop offset="1" stop-color="#171d23"/></linearGradient>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090c0f"/><stop offset=".42" stop-color="#030506"/><stop offset="1" stop-color="#0b0f12"/></linearGradient>
  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#343d46"/><stop offset=".45" stop-color="#aab3bb"/><stop offset=".7" stop-color="#3d464f"/><stop offset="1" stop-color="#161b20"/></linearGradient>
  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f0f3f5"/><stop offset=".45" stop-color="#aab3bb"/><stop offset="1" stop-color="#5c6670"/></linearGradient>
- <pattern id="carbon" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0h7v7H0zM7 7h7v7H7z" fill="#151b21"/><path d="M7 0h7v7H7zM0 7h7v7H0z" fill="#070a0d"/></pattern>
+ <pattern id="carbon" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0h7v7H0zM7 7h7v7H7z" fill="#0d1115"/><path d="M7 0h7v7H7zM0 7h7v7H0z" fill="#030405"/></pattern>
  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#82909c" stroke-opacity=".12" stroke-width="1"/></pattern>
 </defs>
 <rect width="1200" height="360" fill="#020304"/><path d="M0 0H1200V360H0Z" fill="url(#base)"/>
 <path d="M0 0H1200L1080 360H0Z" fill="url(#carbon)" opacity=".56"/>
 <path d="M0 0H1200L1080 10H0Z" fill="url(#edge)" opacity=".8"/><path d="M0 350H1080L1200 360H0Z" fill="url(#edge)" opacity=".55"/>
-<path d="M815 0H1200V360H700Z" fill="#080c10" stroke="#343d46" stroke-width="2"/><path d="M815 0H1200V360H700Z" fill="url(#grid)"/>
+<path d="M815 0H1200V360H700Z" fill="#050709" stroke="#343d46" stroke-width="2"/><path d="M815 0H1200V360H700Z" fill="url(#grid)"/>
 <path d="M860 0L760 360M900 0L800 360" stroke="#8e99a3" stroke-opacity=".12"/>
 <path d="M0 294H760L790 264" fill="none" stroke="#727d87" stroke-opacity=".38"/>
 <path d="M64 54H680" stroke="#aeb7bf" stroke-opacity=".42"/><path d="M64 59H310" stroke="#aeb7bf" stroke-opacity=".18"/>
