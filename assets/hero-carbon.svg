@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">LinuxCompMaster — Forged Black Steel</title>
-<desc id="desc">A brutalist black-steel banner with angular machined plates, fine technical markings, and a circular precision-engineering insignia.</desc>
+<title id="title">Offensive Security — Forged Black Steel</title>
+<desc id="desc">An industrial black-steel banner for offensive security and penetration testing, with a machined gear insignia.</desc>
 <defs>
  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090c0f"/><stop offset=".42" stop-color="#030506"/><stop offset="1" stop-color="#0b0f12"/></linearGradient>
  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#343d46"/><stop offset=".45" stop-color="#aab3bb"/><stop offset=".7" stop-color="#3d464f"/><stop offset="1" stop-color="#161b20"/></linearGradient>
@@ -18,12 +18,12 @@
 <path d="M64 54H680" stroke="#aeb7bf" stroke-opacity=".42"/><path d="M64 59H310" stroke="#aeb7bf" stroke-opacity=".18"/>
 <g fill="#9ba5ae"><circle cx="64" cy="54" r="3"/><circle cx="680" cy="54" r="3"/></g>
 <g font-family="monospace">
- <text x="70" y="103" fill="#aeb7bf" font-size="13" letter-spacing="6">LINUX / SYSTEMS / SECURITY</text>
- <text x="62" y="190" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="800" letter-spacing="-.8">LINUXCOMPMASTER</text>
+ <text x="70" y="103" fill="#aeb7bf" font-size="13" letter-spacing="6">OFFENSIVE SECURITY / RECON / PENTESTING</text>
+ <text x="62" y="190" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="800" letter-spacing="-.8">OFFENSIVE SECURITY</text>
  <path d="M70 214H680" stroke="#89939d" stroke-opacity=".5"/>
- <text x="70" y="254" fill="#c1c8ce" font-size="17" letter-spacing="2.4">ENGINEER THE SYSTEM.</text>
- <text x="70" y="281" fill="#c1c8ce" font-size="17" letter-spacing="2.4">UNDERSTAND THE MACHINE.</text>
- <text x="70" y="326" fill="#68737d" font-size="10" letter-spacing="4">LCM // FIELD NOTES 001</text>
+ <text x="70" y="254" fill="#c1c8ce" font-size="17" letter-spacing="2.4">THINK LIKE AN ATTACKER.</text>
+ <text x="70" y="281" fill="#c1c8ce" font-size="17" letter-spacing="2.4">BUILD LIKE A DEFENDER.</text>
+ <text x="70" y="326" fill="#68737d" font-size="10" letter-spacing="4">RECON // ANALYZE // TEST</text>
 </g>
 <!-- Machined gear insignia with engraved H -->
 <g transform="translate(976 178)">
