@@ -5,6 +5,7 @@
  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090c0f"/><stop offset=".42" stop-color="#030506"/><stop offset="1" stop-color="#0b0f12"/></linearGradient>
  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#343d46"/><stop offset=".45" stop-color="#aab3bb"/><stop offset=".7" stop-color="#3d464f"/><stop offset="1" stop-color="#161b20"/></linearGradient>
  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f0f3f5"/><stop offset=".45" stop-color="#aab3bb"/><stop offset="1" stop-color="#5c6670"/></linearGradient>
+ <linearGradient id="gearMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8dee3"/><stop offset=".35" stop-color="#68737d"/><stop offset=".7" stop-color="#252c32"/><stop offset="1" stop-color="#aeb7bf"/></linearGradient>
  <pattern id="carbon" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0h7v7H0zM7 7h7v7H7z" fill="#0d1115"/><path d="M7 0h7v7H7zM0 7h7v7H0z" fill="#030405"/></pattern>
  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#82909c" stroke-opacity=".12" stroke-width="1"/></pattern>
 </defs>
@@ -25,12 +26,13 @@
  <text x="70" y="326" fill="#68737d" font-size="10" letter-spacing="4">LCM // FIELD NOTES 001</text>
 </g>
 <!-- Circular precision mark: intentionally no letterform -->
-<g transform="translate(976 178)" fill="none" stroke="#9aa5af">
- <circle r="104" stroke-width="2" opacity=".65"/><circle r="84" stroke-width="1" opacity=".45"/>
- <circle r="58" stroke-width="1.5" opacity=".75"/><circle r="8" fill="#aeb7bf" stroke="none"/>
- <path d="M-122 0H122M0 -122V122M-74 -74L74 74M74 -74L-74 74" stroke-width="1" opacity=".32"/>
- <path d="M0 -94C-24 -53 -24 53 0 94C24 53 24 -53 0 -94Z" stroke-width="2" opacity=".8"/>
- <path d="M-94 0C-53 -24 53 -24 94 0C53 24 -53 24 -94 0Z" stroke-width="1.5" opacity=".65"/>
+<g transform="translate(976 178)">
+ <circle r="104" fill="none" stroke="#9aa5af" stroke-width="2" opacity=".65"/>
+ <circle r="84" fill="none" stroke="#9aa5af" stroke-width="1" opacity=".45"/>
+ <path d="M56.00,0.00 L55.80,4.69 L71.75,6.02 L65.15,30.66 L50.67,23.84 L48.50,28.00 L48.50,28.00 L45.98,31.96 L59.12,41.09 L41.09,59.12 L31.96,45.98 L28.00,48.50 L28.00,48.50 L23.84,50.67 L30.66,65.15 L6.02,71.75 L4.69,55.80 L0.00,56.00 L0.00,56.00 L-4.69,55.80 L-6.02,71.75 L-30.66,65.15 L-23.84,50.67 L-28.00,48.50 L-28.00,48.50 L-31.96,45.98 L-41.09,59.12 L-59.12,41.09 L-45.98,31.96 L-48.50,28.00 L-48.50,28.00 L-50.67,23.84 L-65.15,30.66 L-71.75,6.02 L-55.80,4.69 L-56.00,0.00 L-56.00,0.00 L-55.80,-4.69 L-71.75,-6.02 L-65.15,-30.66 L-50.67,-23.84 L-48.50,-28.00 L-48.50,-28.00 L-45.98,-31.96 L-59.12,-41.09 L-41.09,-59.12 L-31.96,-45.98 L-28.00,-48.50 L-28.00,-48.50 L-23.84,-50.67 L-30.66,-65.15 L-6.02,-71.75 L-4.69,-55.80 L-0.00,-56.00 L-0.00,-56.00 L4.69,-55.80 L6.02,-71.75 L30.66,-65.15 L23.84,-50.67 L28.00,-48.50 L28.00,-48.50 L31.96,-45.98 L41.09,-59.12 L59.12,-41.09 L45.98,-31.96 L48.50,-28.00 L48.50,-28.00 L50.67,-23.84 L65.15,-30.66 L71.75,-6.02 L55.80,-4.69 L56.00,-0.00 Z" fill="url(#gearMetal)" stroke="#d0d7dd" stroke-width="2.2" stroke-linejoin="round"/>
+ <circle r="43" fill="#080b0e" stroke="#aeb7bf" stroke-width="2"/>
+ <circle r="36" fill="none" stroke="#69747e" stroke-width="1.2"/>
+ <text x="0" y="19" text-anchor="middle" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="800" letter-spacing="-3">H</text>
 </g>
 <g stroke="#77838e" stroke-width="1" opacity=".55"><path d="M1110 54h34m-17 -17v34M1110 306h34m-17 -17v34"/><path d="M36 306h22m-11 -11v22"/></g>
 <text x="1150" y="337" fill="#59636d" font-family="monospace" font-size="9" text-anchor="end" letter-spacing="2">DESIGNED FOR THE CRAFT</text>
