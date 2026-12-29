@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/hero-carbon.svg" alt="LinuxCompMaster — Black Steel Edition" width="100%">
+<img src="./profile-banner.jpeg" alt="LinuxCompMaster — Black Steel Edition" width="100%">
 <br>
 <strong>SYSTEMS ENGINEERING · SOFTWARE DEVELOPMENT · CYBERSECURITY</strong>
 <br><br>
