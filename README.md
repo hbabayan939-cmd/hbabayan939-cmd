@@ -73,23 +73,49 @@ Treat every technical challenge as an opportunity to learn.
 
 <img src="assets/divider-metal.svg" alt="" width="100%">
 
-## // DEVELOPMENT TELEMETRY
+## // OPERATOR PROFILE
 
 <div align="center">
-<table>
+<table width="100%">
 <tr>
-<td align="center" width="50%">
-<strong>CODEBASE METRICS</strong><br>
-<img src="https://github-stats-extended.vercel.app/api?username=hbabayan939-cmd&show_icons=true&hide_title=true&hide_rank=true&include_all_commits=true&hide=issues&bg_color=050607&title_color=c8cdd3&text_color=9ba3ab&icon_color=c8cdd3&border_color=343a40&hide_border=false" alt="GitHub account statistics" width="100%">
-</td>
-<td align="center" width="50%">
-<strong>LANGUAGE FOOTPRINT</strong><br>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hbabayan939-cmd&layout=compact&langs_count=6&bg_color=050607&title_color=c8cdd3&text_color=9ba3ab&border_color=343a40&hide_border=false" alt="Most used programming languages" width="100%">
+<td align="center" colspan="2">
+<strong>PERSONNEL RECORD // TECHNICAL DIVISION</strong><br>
+<sub>PROFILE CLASS: DEVELOPER · SECURITY RESEARCHER IN TRAINING</sub>
 </td>
 </tr>
+<tr>
+<td width="28%" align="center">
+<strong>IDENTIFIER</strong><br>
+<code>LINUXCOMPMASTER</code>
+</td>
+<td>
+<strong>PRIMARY DISCIPLINE</strong><br>
+Systems engineering · Software development · Cybersecurity
+</td>
+</tr>
+<tr>
+<td align="center"><strong>MISSION</strong></td>
+<td>Understand system behavior, build practical tools, and study security through authorized labs and controlled environments.</td>
+</tr>
+<tr>
+<td align="center"><strong>TOOLCHAIN</strong></td>
+<td>Linux · Debian · Neovim · Kitty · Python · C++ · Bash · Nmap · Netcat</td>
+</tr>
+<tr>
+<td align="center"><strong>FOCUS</strong></td>
+<td>Offensive security fundamentals · Network reconnaissance · Linux internals · Programming</td>
+</tr>
+<tr>
+<td align="center"><strong>WORK METHOD</strong></td>
+<td>RESEARCH → ANALYZE → BUILD → TEST → DOCUMENT</td>
+</tr>
+<tr>
+<td align="center"><strong>STATUS</strong></td>
+<td><code>ACTIVE // LEARNING & BUILDING</code></td>
+</tr>
 </table>
-<a href="https://github.com/hbabayan939-cmd?tab=repositories"><img src="https://img.shields.io/badge/INSPECT-REPOSITORIES-171b20?style=for-the-badge&logo=github&logoColor=c8cdd3&labelColor=050607" alt="Inspect repositories"></a>
-<a href="https://github.com/hbabayan939-cmd?tab=activity"><img src="https://img.shields.io/badge/OPEN-ACTIVITY_LOG-171b20?style=for-the-badge&logo=git&logoColor=c8cdd3&labelColor=050607" alt="Open GitHub activity log"></a>
+<br>
+<strong>NO SHORTCUTS. NO BLIND TRUST. UNDERSTAND THE SYSTEM.</strong>
 </div>
 
 <img src="assets/divider-metal.svg" alt="" width="100%">
