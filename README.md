@@ -73,10 +73,23 @@ Treat every technical challenge as an opportunity to learn.
 
 <img src="assets/divider-metal.svg" alt="" width="100%">
 
-## // COMMIT ACTIVITY
+## // DEVELOPMENT TELEMETRY
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hbabayan939-cmd&bg_color=050607&color=c8cdd3&line=8b949e&point=e5e8eb&area=true&hide_border=true&custom_title=COMMIT%20HISTORY" alt="GitHub commit activity graph" width="100%">
+<table>
+<tr>
+<td align="center" width="50%">
+<strong>CODEBASE METRICS</strong><br>
+<img src="https://github-readme-stats.vercel.app/api?username=hbabayan939-cmd&show_icons=true&hide_title=true&hide_rank=true&include_all_commits=true&hide=issues&bg_color=050607&title_color=c8cdd3&text_color=9ba3ab&icon_color=c8cdd3&border_color=343a40&hide_border=false" alt="GitHub account statistics" width="100%">
+</td>
+<td align="center" width="50%">
+<strong>LANGUAGE FOOTPRINT</strong><br>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hbabayan939-cmd&layout=compact&langs_count=6&bg_color=050607&title_color=c8cdd3&text_color=9ba3ab&border_color=343a40&hide_border=false" alt="Most used programming languages" width="100%">
+</td>
+</tr>
+</table>
+<a href="https://github.com/hbabayan939-cmd?tab=repositories"><img src="https://img.shields.io/badge/INSPECT-REPOSITORIES-171b20?style=for-the-badge&logo=github&logoColor=c8cdd3&labelColor=050607" alt="Inspect repositories"></a>
+<a href="https://github.com/hbabayan939-cmd?tab=activity"><img src="https://img.shields.io/badge/OPEN-ACTIVITY_LOG-171b20?style=for-the-badge&logo=git&logoColor=c8cdd3&labelColor=050607" alt="Open GitHub activity log"></a>
 </div>
 
 <img src="assets/divider-metal.svg" alt="" width="100%">
