@@ -73,12 +73,6 @@ Treat every technical challenge as an opportunity to learn.
 
 <img src="assets/divider-metal.svg" alt="" width="100%">
 
-## // OPERATOR PROFILE
-
-<div align="center">
-<img src="assets/operator-profile.svg" alt="Operator Profile — Black Steel technical dossier" width="100%">
-</div>
-
 <img src="assets/divider-metal.svg" alt="" width="100%">
 
 ## // CONTACT & SOURCE
