@@ -76,46 +76,7 @@ Treat every technical challenge as an opportunity to learn.
 ## // OPERATOR PROFILE
 
 <div align="center">
-<table width="100%">
-<tr>
-<td align="center" colspan="2">
-<strong>PERSONNEL RECORD // TECHNICAL DIVISION</strong><br>
-<sub>PROFILE CLASS: DEVELOPER · SECURITY RESEARCHER IN TRAINING</sub>
-</td>
-</tr>
-<tr>
-<td width="28%" align="center">
-<strong>IDENTIFIER</strong><br>
-<code>LINUXCOMPMASTER</code>
-</td>
-<td>
-<strong>PRIMARY DISCIPLINE</strong><br>
-Systems engineering · Software development · Cybersecurity
-</td>
-</tr>
-<tr>
-<td align="center"><strong>MISSION</strong></td>
-<td>Understand system behavior, build practical tools, and study security through authorized labs and controlled environments.</td>
-</tr>
-<tr>
-<td align="center"><strong>TOOLCHAIN</strong></td>
-<td>Linux · Debian · Neovim · Kitty · Python · C++ · Bash · Nmap · Netcat</td>
-</tr>
-<tr>
-<td align="center"><strong>FOCUS</strong></td>
-<td>Offensive security fundamentals · Network reconnaissance · Linux internals · Programming</td>
-</tr>
-<tr>
-<td align="center"><strong>WORK METHOD</strong></td>
-<td>RESEARCH → ANALYZE → BUILD → TEST → DOCUMENT</td>
-</tr>
-<tr>
-<td align="center"><strong>STATUS</strong></td>
-<td><code>ACTIVE // LEARNING & BUILDING</code></td>
-</tr>
-</table>
-<br>
-<strong>NO SHORTCUTS. NO BLIND TRUST. UNDERSTAND THE SYSTEM.</strong>
+<img src="assets/operator-profile.svg" alt="Operator Profile — Black Steel technical dossier" width="100%">
 </div>
 
 <img src="assets/divider-metal.svg" alt="" width="100%">
