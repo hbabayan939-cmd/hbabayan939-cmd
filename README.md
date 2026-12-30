@@ -80,11 +80,11 @@ Treat every technical challenge as an opportunity to learn.
 <tr>
 <td align="center" width="50%">
 <strong>CODEBASE METRICS</strong><br>
-<img src="https://github-readme-stats.vercel.app/api?username=hbabayan939-cmd&show_icons=true&hide_title=true&hide_rank=true&include_all_commits=true&hide=issues&bg_color=050607&title_color=c8cdd3&text_color=9ba3ab&icon_color=c8cdd3&border_color=343a40&hide_border=false" alt="GitHub account statistics" width="100%">
+<img src="https://github-stats-extended.vercel.app/api?username=hbabayan939-cmd&show_icons=true&hide_title=true&hide_rank=true&include_all_commits=true&hide=issues&bg_color=050607&title_color=c8cdd3&text_color=9ba3ab&icon_color=c8cdd3&border_color=343a40&hide_border=false" alt="GitHub account statistics" width="100%">
 </td>
 <td align="center" width="50%">
 <strong>LANGUAGE FOOTPRINT</strong><br>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hbabayan939-cmd&layout=compact&langs_count=6&bg_color=050607&title_color=c8cdd3&text_color=9ba3ab&border_color=343a40&hide_border=false" alt="Most used programming languages" width="100%">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hbabayan939-cmd&layout=compact&langs_count=6&bg_color=050607&title_color=c8cdd3&text_color=9ba3ab&border_color=343a40&hide_border=false" alt="Most used programming languages" width="100%">
 </td>
 </tr>
 </table>
