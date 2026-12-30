@@ -73,6 +73,14 @@ Treat every technical challenge as an opportunity to learn.
 
 <img src="assets/divider-metal.svg" alt="" width="100%">
 
+## // COMMIT ACTIVITY
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hbabayan939-cmd&bg_color=050607&color=c8cdd3&line=8b949e&point=e5e8eb&area=true&hide_border=true&custom_title=COMMIT%20HISTORY" alt="GitHub commit activity graph" width="100%">
+</div>
+
+<img src="assets/divider-metal.svg" alt="" width="100%">
+
 ## // CONTACT & SOURCE
 
 <div align="center">
