@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#101214"/><stop offset="1" stop-color="#030405"/></linearGradient>
+ <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#aeb4ba"/><stop offset=".5" stop-color="#42484e"/><stop offset="1" stop-color="#c5c9cd"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8b9299" stroke-opacity=".08" stroke-width="1"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1600" height="650" fill="url(#bg)"/><rect width="1600" height="650" fill="url(#grid)"/>
+<path d="M18 18H1582V632H18Z" fill="none" stroke="url(#metal)" stroke-width="2"/>
+<path d="M18 66H1582M18 590H1582" stroke="#8e959b" stroke-opacity=".6"/>
+<g fill="#c5c9cd" font-family="monospace">
+ <text x="54" y="52" font-size="31" letter-spacing="5" font-weight="bold">OPERATOR PROFILE //</text>
+ <text x="1330" y="47" font-size="13" letter-spacing="2">GITHUB DOSSIER</text>
+ <text x="55" y="619" font-size="13" letter-spacing="3">OPEN SOURCE  //  LINUX  //  SECURITY  //  DEVELOPMENT</text>
+</g>
+<!-- portrait panel -->
+<path d="M35 92H390L414 116V555L390 579H35Z" fill="#080a0c" stroke="url(#metal)" stroke-width="2"/>
+<path d="M52 110H375L396 131V538L375 559H52Z" fill="#111518" stroke="#555d64"/>
+<circle cx="224" cy="277" r="123" fill="#30363b" stroke="#858d94" stroke-width="2"/>
+<circle cx="224" cy="277" r="108" fill="#171b1f" stroke="#727a81" stroke-dasharray="3 7"/>
+<path d="M106 475Q121 382 184 359L191 330Q162 307 169 261Q170 193 226 186Q291 190 286 269Q285 316 255 336L261 361Q326 381 345 475Z" fill="#050607" stroke="#747b82" stroke-width="2"/>
+<path d="M166 275Q148 214 202 180Q256 159 288 214L277 279Q258 244 224 237Q195 267 166 275Z" fill="#050607" stroke="#626a71" stroke-width="2"/>
+<path d="M145 393L111 475M303 392L341 475" stroke="#42494f" stroke-width="8"/>
+<path d="M60 125H102M60 125V167M388 125H346M388 125V167M60 544H102M60 544V502M388 544H346M388 544V502" stroke="#b5bbc0" stroke-width="3"/>
+<text x="224" y="526" text-anchor="middle" fill="#aeb4ba" font-family="monospace" font-size="12" letter-spacing="3">IDENTITY // CLASSIFIED</text>
+<!-- middle panels -->
+<g font-family="monospace">
+ <g fill="#aeb4ba" font-size="13" letter-spacing="2"><text x="458" y="119">IDENTIFIER</text><text x="458" y="224">PRIMARY DISCIPLINE</text><text x="458" y="329">MISSION</text></g>
+ <g fill="#e0e3e6" font-size="25"><text x="458" y="151">hbabayan939-cmd</text><text x="458" y="256" font-size="20">Development  •  Cybersecurity</text><text x="458" y="361" font-size="20" font-style="italic">Build. Explore. Secure.</text></g>
+ <g stroke="#5c646b"><path d="M440 177H950M440 282H950M440 387H950"/></g>
+ <g fill="#aeb4ba" font-size="13" letter-spacing="2"><text x="458" y="433">FOCUS AREAS</text><text x="458" y="531">STATUS</text></g>
+ <g fill="#d4d8dc" font-size="18"><text x="458" y="465">LINUX   |   C++   |   PYTHON   |   PENTESTING</text><text x="458" y="560" font-style="italic">CONTINUOUSLY LEARNING...</text></g>
+ <rect x="440" y="405" width="510" height="77" rx="3" fill="#0a0c0e" stroke="#6b737a"/>
+ <rect x="440" y="503" width="510" height="77" rx="3" fill="#0a0c0e" stroke="#6b737a"/>
+</g>
+<!-- right panels -->
+<g font-family="monospace">
+ <path d="M990 92H1565V310H990Z" fill="#090b0d" stroke="#747c83" stroke-width="1.5"/>
+ <text x="1020" y="128" fill="#c5c9cd" font-size="17" letter-spacing="3">TECH STACK</text>
+ <path d="M1015 150H1540" stroke="#42494f"/>
+ <g fill="#d0d4d8" stroke="#747c83" stroke-width="1.5">
+  <rect x="1020" y="177" width="62" height="74" rx="5"/><rect x="1095" y="177" width="62" height="74" rx="5"/><rect x="1170" y="177" width="62" height="74" rx="5"/><rect x="1245" y="177" width="62" height="74" rx="5"/><rect x="1320" y="177" width="62" height="74" rx="5"/><rect x="1395" y="177" width="62" height="74" rx="5"/><rect x="1470" y="177" width="62" height="74" rx="5"/>
+ </g>
+ <g fill="#111518" font-size="22" font-weight="bold" text-anchor="middle"><text x="1051" y="222">L</text><text x="1126" y="222">C++</text><text x="1201" y="222">Py</text><text x="1276" y="222">JS</text><text x="1351" y="222">TS</text><text x="1426" y="222">R</text><text x="1501" y="222">&gt;_</text></g>
+ <path d="M990 338H1565V580H990Z" fill="#090b0d" stroke="#747c83" stroke-width="1.5"/>
+ <text x="1020" y="375" fill="#c5c9cd" font-size="17" letter-spacing="3">SYSTEM INFO</text>
+ <path d="M1015 394H1540" stroke="#42494f"/>
+ <g fill="#858e96" font-size="15"><text x="1020" y="434">OS</text><text x="1020" y="470">DESKTOP</text><text x="1020" y="506">SHELL</text><text x="1020" y="542">EDITOR</text></g>
+ <g fill="#d0d4d8" font-size="15"><text x="1115" y="434">Debian 12 · Bookworm</text><text x="1115" y="470">XFCE</text><text x="1115" y="506">Bash / Fish</text><text x="1115" y="542">Neovim</text></g>
+ <g transform="translate(1430 485)" fill="none" stroke="#7b838a" stroke-width="8"><circle r="62" stroke-dasharray="280 110"/><path d="M-29 -9A34 34 0 1 1 22 25" stroke-width="4"/></g>
+</g>
+<g fill="none" stroke="#8d959c" stroke-width="2"><path d="M24 24L72 24L24 72ZM1576 24L1528 24L1576 72ZM24 626L72 626L24 578ZM1576 626L1528 626L1576 578"/></g>
+</svg>
