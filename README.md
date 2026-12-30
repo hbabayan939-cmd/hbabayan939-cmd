@@ -73,8 +73,6 @@ Treat every technical challenge as an opportunity to learn.
 
 <img src="assets/divider-metal.svg" alt="" width="100%">
 
-<img src="assets/divider-metal.svg" alt="" width="100%">
-
 ## // CONTACT & SOURCE
 
 <div align="center">
